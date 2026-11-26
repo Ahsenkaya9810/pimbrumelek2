@@ -1,0 +1,9 @@
+PİMBRU — MELEK AKKAYALI — GÜNCEL FOTOĞRAFLAR
+
+Onaylanan Pimbru tasarımı, beş gönderi, yorumların sade görünümü ve galeri paylaşımı korunmuştur.
+Profil fotoğrafı: 04_Melek_Yagmur (trençkot ve şemsiye).
+Gönderi görselleri: 01 Çay, 02 Park, 03 Kafe, 04 Yağmur, 05 Ev (son rötuşlu sürümler).
+Fotoğraf seçimi: Fotoğraf paylaş > Galeriden fotoğraf seç > Paylaş; açıklama yazmak zorunlu değildir.
+Fotoğraf üzerine dokununca büyür. Kullanıcının yüklediği gönderi yalnızca aynı tarayıcıda saklanır.
+ZIP içindeki dosyaların tamamını GitHub repo kök dizinine yükleyin. Klasör yoktur.
+Görseller rötuşlanmış olup yapay üretim kaynaklı kusurlar tamamen giderilmiş olmayabilir.
